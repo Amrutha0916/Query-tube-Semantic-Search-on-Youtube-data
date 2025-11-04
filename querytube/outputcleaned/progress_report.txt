@@ -1,0 +1,20 @@
+YOUTUBE TRANSCRIPT EXTRACTION REPORT
+Generated: 2025-09-22 19:16:57
+==================================================
+Total Videos: 50
+Processed: 50
+Successful: 50
+Failed: 0
+Success Rate: 100.0%
+Runtime: 51.9 minutes
+
+Transcript Types:
+  manual: 0
+  auto-generated: 0
+  unknown: 50
+
+Proxy Statistics:
+  Total: 36
+  Working: 36
+  Failed: 0
+  Avg Success Rate: 1.00
