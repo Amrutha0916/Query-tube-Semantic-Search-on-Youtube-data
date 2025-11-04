@@ -114,13 +114,13 @@ Vector database collection (`youtube_data`)
 ---
 
 ### ⚙️ **End-to-End Flow Summary**
-
-YouTube Data API → Metadata CSV
-↓
-Transcript Extraction → Transcripts CSV
-↓
-Data Cleaning / EDA → Cleaned & Validated Datasets
-↓
-Embedding Generation → ChromaDB Vector Store
-↓
+YouTube Data API → Metadata CSV  
+        ↓  
+Transcript Extraction → Transcripts CSV  
+        ↓  
+Data Cleaning / EDA → Cleaned & Validated Datasets  
+        ↓  
+Embedding Generation → ChromaDB Vector Store  
+        ↓  
 Semantic Search API + Frontend → Interactive QueryTube UI
+
